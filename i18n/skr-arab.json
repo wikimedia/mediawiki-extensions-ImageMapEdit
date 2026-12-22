@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"imagemapedit-circle": "دائرہ",
@@ -10,5 +11,47 @@
 	"imagemapedit-radius": "رداس",
 	"imagemapedit-rectbottom": "تل",
 	"imagemapedit-rectleft": "کھبے",
-	"imagemapedit-rectright": "سڄے"
+	"imagemapedit-rectright": "سڄے",
+	"imagemapedit-desc": "تصویر نقشیاں نال جڑیاں تصویراں دی تعاملی تخلیق دی اجازت ݙیندے۔",
+	"imagemapedit-bottomleft": "ہیٹھ کھٻا",
+	"imagemapedit-bottomright": "ہیٹھ سڄا",
+	"imagemapedit-circlechoose1": "کھٻے ماؤس بٹن نال چݨو",
+	"imagemapedit-circlechoose2": "سڄے ماؤس بٹن نال چݨو",
+	"imagemapedit-coordinates": "متناسق",
+	"imagemapedit-deletearea": "چݨیا ہویا علاقہ مٹاؤ",
+	"imagemapedit-deletecoordinates": "سارے مختصات مٹاؤ",
+	"imagemapedit-display-interface": "تصویر دے نقشے نال تصویر شامل کرو",
+	"imagemapedit-editarea": "علاقہ ترمیم کرو",
+	"imagemapedit-error-imagenotfound": "ImageMapEdit: صفحے دی ساخت وچ تصویر کائنی لبھی۔",
+	"imagemapedit-generatedwikicode": "تصویر کیتے بݨایا ہویا شامل کرݨ دا کوڈ",
+	"imagemapedit-hidetextbox": "متن والا خانہ لکاؤ",
+	"imagemapedit-imagealttext": "متبادل متن",
+	"imagemapedit-imagedescription": "تصویر دی تفصیل",
+	"imagemapedit-imagedisplaydimensions": "ݙکھاوݨ دا سائز",
+	"imagemapedit-imagedisplayposition": "ݙکھاوݨ دی جاہ",
+	"imagemapedit-imagedisplayposition-left": "کھٻے پاسے سیدھا کرو",
+	"imagemapedit-imagedisplayposition-center": "ادھ وچ",
+	"imagemapedit-imagedisplayposition-right": "سڄے پاسے سیدھا کرو",
+	"imagemapedit-imagedisplaytype": "ݙکھاوݨ دی قسم",
+	"imagemapedit-imagedisplaytype-thumbnail": "تھمب نیل",
+	"imagemapedit-imagedisplaytype-border": "کنڈھا",
+	"imagemapedit-imagedisplaytype-frameless": "فریم کائنی",
+	"imagemapedit-import": "اندر گھن آؤ",
+	"imagemapedit-importareas": "موجود ImageMap تصویر جڑن کوڈ توں تصویر نقشے دے علاقے اندر گھن آؤ",
+	"imagemapedit-infolinkposition": "معلومات لنک دی جاہ",
+	"imagemapedit-linktarget": "لنک دا ٹارگٹ",
+	"imagemapedit-linktitle": "لنک عنوان",
+	"imagemapedit-newarea": "نواں علاقہ بݨاؤ",
+	"imagemapedit-nolink": "معلومات لنک کائنی",
+	"imagemapedit-notspecified": "مقرر کائنی",
+	"imagemapedit-poly": "کثیرالاضلاع",
+	"imagemapedit-polychoose": "کھٻے ماؤس بٹن نال نواں کونا شامل کرو",
+	"imagemapedit-preferences": "عمومی ترجیحاں",
+	"imagemapedit-rect": "مستطیل",
+	"imagemapedit-rectchoose1": "کھٻے ماؤس بٹن نال چݨو",
+	"imagemapedit-rectchoose2": "سڄے ماؤس بٹن نال چݨو",
+	"imagemapedit-recttop": "اتے",
+	"imagemapedit-showtextbox": "متن خانہ ݙکھاؤ",
+	"imagemapedit-topleft": "اتے کھٻا",
+	"imagemapedit-topright": "اتے سڄا"
 }
